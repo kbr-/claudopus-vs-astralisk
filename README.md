@@ -38,3 +38,11 @@ Balance experiments, assumptions, and reproducible Monte Carlo commands are in [
 With Node.js installed, run `node tests/engine.test.cjs` and `node tests/planner.test.cjs` and `node tests/opening-shield.test.cjs`. This covers shielding, failed confidence attacks, confidence reduction, capped healing, exhausted PP, recoil draws, post-knockout lockout, and 200 complete simulated battles. Node.js is only needed for this optional check, not for playing or hosting the game.
 
 Pages setup reference: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+## Homepage embed
+
+On the same origin, embed `/claudopus-vs-astralisk/?embed=1` in an iframe. That mode starts muted and sends `{ type: 'claudopus:height', height }` to the parent whenever the cabinet's height changes. The host should accept the message only from its own game frame and origin. Keep a normal link to the standalone game. No second copy of the game is needed.
+
+**Build — WALASZECUS: RAMA, NIE DRUGA GRA.** One cabinet, two presentations; the host pays for the frame and resize integration, not a second copy of the game. Deploy the game update before the homepage update.
+
+> *Fiction:* Gobelinus turns the whole cabinet grayscale. Walaszecus puts the color screen back and keeps the white frame. “I bought a frame, not a second game.”
